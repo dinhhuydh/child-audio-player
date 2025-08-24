@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Xcode build artifacts
+DerivedData/
+build/
+*.xcarchive
+*.xcresult
+*.ipa
+*.dSYM
+dSYMs/
+
+# Xcode user data (per‑developer)
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+
+# Project/workspace user data folders
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Package managers (uncomment if used)
+# Pods/
+# Carthage/Build/
+# .swiftpm/
+# .build/
+
+# Fastlane (if used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Logs and temp
+*.log
+*.moved-aside
+

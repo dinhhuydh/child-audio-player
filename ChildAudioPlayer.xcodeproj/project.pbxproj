@@ -1,0 +1,284 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 50;
+  objects = {
+
+/* Begin PBXBuildFile section */
+    B100000128F6A70000000001 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B100000028F6A70000000001 /* AppDelegate.m */; };
+    B100000228F6A70000000001 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B100000428F6A70000000001 /* SceneDelegate.m */; };
+    B100000528F6A70000000001 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B100000728F6A70000000001 /* ViewController.m */; };
+    B100000828F6A70000000001 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = B100000928F6A70000000001 /* main.m */; };
+    B100000A28F6A70000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100000B28F6A70000000001 /* Assets.xcassets */; };
+    B100000C28F6A70000000001 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B100001528F6A70000000001 /* AVFoundation.framework */; };
+    B100000D28F6A70000000001 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B100001328F6A70000000001 /* UIKit.framework */; };
+    B100000E28F6A70000000001 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B100001428F6A70000000001 /* Foundation.framework */; };
+    B100003128F6B00000000001 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B100003028F6B00000000001 /* MediaPlayer.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+    B100000F28F6A70000000001 /* ChildAudioPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChildAudioPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    B100001028F6A70000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+    B100000028F6A70000000001 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+    B100000128F6A70000000002 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+    B100000328F6A70000000001 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+    B100000428F6A70000000001 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+    B100000628F6A70000000001 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+    B100000728F6A70000000001 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+    B100000928F6A70000000001 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+    B100000B28F6A70000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+    B100001328F6A70000000001 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+    B100001428F6A70000000001 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+    B100001528F6A70000000001 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+    B100003028F6B00000000001 /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = System/Library/Frameworks/MediaPlayer.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+    B100001628F6A70000000001 /* Frameworks */ = {
+      isa = PBXFrameworksBuildPhase;
+      buildActionMask = 2147483647;
+      files = (
+        B100000E28F6A70000000001 /* Foundation.framework in Frameworks */,
+        B100000D28F6A70000000001 /* UIKit.framework in Frameworks */,
+        B100000C28F6A70000000001 /* AVFoundation.framework in Frameworks */,
+        B100003128F6B00000000001 /* MediaPlayer.framework in Frameworks */,
+      );
+      runOnlyForDeploymentPostprocessing = 0;
+    };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+    B100001728F6A70000000001 = {
+      isa = PBXGroup;
+      children = (
+        B100001A28F6A70000000001 /* ChildAudioPlayer */,
+        B100001928F6A70000000001 /* Products */,
+        B100001B28F6A70000000001 /* Frameworks */,
+      );
+      sourceTree = "<group>";
+    };
+    B100001928F6A70000000001 /* Products */ = {
+      isa = PBXGroup;
+      children = (
+        B100000F28F6A70000000001 /* ChildAudioPlayer.app */,
+      );
+      name = Products;
+      sourceTree = "<group>";
+    };
+    B100001B28F6A70000000001 /* Frameworks */ = {
+      isa = PBXGroup;
+      children = (
+        B100003028F6B00000000001 /* MediaPlayer.framework */,
+        B100001528F6A70000000001 /* AVFoundation.framework */,
+        B100001328F6A70000000001 /* UIKit.framework */,
+        B100001428F6A70000000001 /* Foundation.framework */,
+      );
+      name = Frameworks;
+      sourceTree = "<group>";
+    };
+    B100001A28F6A70000000001 /* ChildAudioPlayer */ = {
+      isa = PBXGroup;
+      children = (
+        B100000128F6A70000000002 /* AppDelegate.h */,
+        B100000028F6A70000000001 /* AppDelegate.m */,
+        B100000328F6A70000000001 /* SceneDelegate.h */,
+        B100000428F6A70000000001 /* SceneDelegate.m */,
+        B100000628F6A70000000001 /* ViewController.h */,
+        B100000728F6A70000000001 /* ViewController.m */,
+        B100000B28F6A70000000001 /* Assets.xcassets */,
+        B100001028F6A70000000001 /* Info.plist */,
+        B100000928F6A70000000001 /* main.m */,
+      );
+      path = ChildAudioPlayer;
+      sourceTree = "<group>";
+    };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+    B100001C28F6A70000000001 /* ChildAudioPlayer */ = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = B100002828F6A70000000001 /* Build configuration list for PBXNativeTarget "ChildAudioPlayer" */;
+      buildPhases = (
+        B100001D28F6A70000000001 /* Sources */,
+        B100001628F6A70000000001 /* Frameworks */,
+        B100001E28F6A70000000001 /* Resources */,
+      );
+      buildRules = (
+      );
+      dependencies = (
+      );
+      name = ChildAudioPlayer;
+      productName = ChildAudioPlayer;
+      productReference = B100000F28F6A70000000001 /* ChildAudioPlayer.app */;
+      productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+    B100001828F6A70000000001 /* Project object */ = {
+      isa = PBXProject;
+      attributes = {
+        LastUpgradeCheck = 1300;
+        ORGANIZATIONNAME = "";
+        TargetAttributes = {
+          B100001C28F6A70000000001 = {
+            CreatedOnToolsVersion = 13.0;
+          };
+        };
+      };
+      buildConfigurationList = B100002528F6A70000000001 /* Build configuration list for PBXProject "ChildAudioPlayer" */;
+      compatibilityVersion = "Xcode 13.0";
+      developmentRegion = en;
+      hasScannedForEncodings = 0;
+      knownRegions = (
+        en,
+      );
+      mainGroup = B100001728F6A70000000001;
+      productRefGroup = B100001928F6A70000000001 /* Products */;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (
+        B100001C28F6A70000000001 /* ChildAudioPlayer */,
+      );
+    };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+    B100001E28F6A70000000001 /* Resources */ = {
+      isa = PBXResourcesBuildPhase;
+      buildActionMask = 2147483647;
+      files = (
+        B100000A28F6A70000000001 /* Assets.xcassets in Resources */,
+      );
+      runOnlyForDeploymentPostprocessing = 0;
+    };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+    B100001D28F6A70000000001 /* Sources */ = {
+      isa = PBXSourcesBuildPhase;
+      buildActionMask = 2147483647;
+      files = (
+        B100000828F6A70000000001 /* main.m in Sources */,
+        B100000528F6A70000000001 /* ViewController.m in Sources */,
+        B100000228F6A70000000001 /* SceneDelegate.m in Sources */,
+        B100000128F6A70000000001 /* AppDelegate.m in Sources */,
+      );
+      runOnlyForDeploymentPostprocessing = 0;
+    };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+    B100002628F6A70000000001 /* Debug */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ANALYZER_NONNULL = YES;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        CODE_SIGN_IDENTITY = "";
+        IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+        LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+        MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.ChildAudioPlayer;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        TARGETED_DEVICE_FAMILY = 2;
+      };
+      name = Debug;
+    };
+    B100002728F6A70000000001 /* Release */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ANALYZER_NONNULL = YES;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        CODE_SIGN_IDENTITY = "";
+        IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+        LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+        MTL_ENABLE_DEBUG_INFO = NO;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.ChildAudioPlayer;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        TARGETED_DEVICE_FAMILY = 2;
+      };
+      name = Release;
+    };
+    B100002928F6A70000000001 /* Debug */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ANALYZER_NONNULL = YES;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        CURRENT_PROJECT_VERSION = 1;
+        DEVELOPMENT_TEAM = "";
+        GCC_C_LANGUAGE_STANDARD = gnu11;
+        INFOPLIST_FILE = ChildAudioPlayer/Info.plist;
+        IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+        LD_RUNPATH_SEARCH_PATHS = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        );
+        MARKETING_VERSION = 1.0;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.ChildAudioPlayer;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        TARGETED_DEVICE_FAMILY = 2;
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+      };
+      name = Debug;
+    };
+    B100002A28F6A70000000001 /* Release */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ANALYZER_NONNULL = YES;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        CURRENT_PROJECT_VERSION = 1;
+        DEVELOPMENT_TEAM = "";
+        GCC_C_LANGUAGE_STANDARD = gnu11;
+        INFOPLIST_FILE = ChildAudioPlayer/Info.plist;
+        IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+        LD_RUNPATH_SEARCH_PATHS = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        );
+        MARKETING_VERSION = 1.0;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.ChildAudioPlayer;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        TARGETED_DEVICE_FAMILY = 2;
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+      };
+      name = Release;
+    };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+    B100002528F6A70000000001 /* Build configuration list for PBXProject "ChildAudioPlayer" */ = {
+      isa = XCConfigurationList;
+      buildConfigurations = (
+        B100002628F6A70000000001 /* Debug */,
+        B100002728F6A70000000001 /* Release */,
+      );
+      defaultConfigurationIsVisible = 0;
+      defaultConfigurationName = Debug;
+    };
+    B100002828F6A70000000001 /* Build configuration list for PBXNativeTarget "ChildAudioPlayer" */ = {
+      isa = XCConfigurationList;
+      buildConfigurations = (
+        B100002928F6A70000000001 /* Debug */,
+        B100002A28F6A70000000001 /* Release */,
+      );
+      defaultConfigurationIsVisible = 0;
+      defaultConfigurationName = Debug;
+    };
+/* End XCConfigurationList section */
+
+  };
+  rootObject = B100001828F6A70000000001 /* Project object */;
+}
